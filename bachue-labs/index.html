@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bachué Labs — Consultoría en Analítica Avanzada, Ciencia de Datos e IA</title>
+  <meta name="description" content="Bachué Labs es la firma de consultoría liderada por Kevin Sossa especializada en analítica avanzada, ciencia de datos, inteligencia artificial (NLP) y formación in-company." />
+  <link rel="canonical" href="https://kevinsossa.com/bachue-labs/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            ink: '#0F172A',
+            navy: '#0B1120',
+            canvas: '#F8FAFC',
+            cobalt: '#2563EB',
+            skytech: '#38BDF8',
+            amberdata: '#F59E0B',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .bg-grid-dark {
+      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(56, 189, 248, 0.07) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink antialiased">
+
+  <!-- Navegación Corporativa -->
+  <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-800 border border-skytech/30 text-skytech font-mono text-xs font-bold">BL</span>
+        <div class="leading-tight">
+          <span class="block text-sm font-bold text-white tracking-tight">Bachué Labs</span>
+          <span class="block text-[10px] font-mono uppercase tracking-widest text-slate-400">Datos · Decisión · IA</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#servicios" class="hover:text-white transition">Servicios</a>
+        <a href="#metodologia" class="hover:text-white transition">Metodología</a>
+        <a href="#contacto" class="hover:text-white transition">Contacto</a>
+        <a href="../" class="text-xs font-mono text-skytech hover:text-white transition">← Volver a kevinsossa.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero B2B -->
+    <section class="bg-navy text-white bg-grid-dark border-b border-slate-800">
+      <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+        <div class="max-w-3xl space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-mono text-skytech">
+            <span class="h-2 w-2 rounded-full bg-amberdata"></span>
+            Consultoría B2B & Formación Corporativa
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1]">
+            Convertimos los datos de tu organización en <span class="text-skytech">decisiones medibles.</span>
+          </h1>
+
+          <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+            En <strong>Bachué Labs</strong> combinamos rigor estadístico, investigación aplicada en inteligencia artificial y claridad de negocio para resolver problemas reales sin humo tecnológico.
+          </p>
+
+          <div class="pt-3 flex flex-wrap gap-3">
+            <a href="#contacto" class="px-6 py-3.5 rounded-xl bg-skytech text-navy text-sm font-bold hover:bg-white transition">
+              Agendar diagnóstico inicial
+            </a>
+            <a href="#servicios" class="px-6 py-3.5 rounded-xl border border-slate-700 text-white text-sm font-semibold hover:border-skytech transition">
+              Explorar líneas de servicio
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Líneas de Servicio -->
+    <section id="servicios" class="max-w-5xl mx-auto px-6 py-20">
+      <div class="max-w-2xl mb-12">
+        <p class="text-xs font-mono uppercase tracking-widest text-cobalt font-semibold mb-2">Soluciones</p>
+        <h2 class="text-3xl font-extrabold tracking-tight text-ink">Cómo acompañamos a tu equipo</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 space-y-3">
+          <span class="inline-block font-mono text-xs font-bold text-cobalt bg-blue-50 px-2.5 py-1 rounded-md">01 · ANALÍTICA</span>
+          <h3 class="text-lg font-bold text-ink">Analítica Avanzada & Ciencia de Datos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Diseño de modelos estadísticos y predictivos, estructuración de indicadores clave (KPIs), tableros ejecutivos y validación experimental para reducir la incertidumbre operativa.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 space-y-3">
+          <span class="inline-block font-mono text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md">02 · IA & NLP</span>
+          <h3 class="text-lg font-bold text-ink">Inteligencia Artificial Aplicada</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Soluciones de Procesamiento de Lenguaje Natural (NLP), clasificación automatizada de documentos, extracción de conocimiento de texto no estructurado y evaluación rigurosa de modelos.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 space-y-3">
+          <span class="inline-block font-mono text-xs font-bold text-sky-700 bg-sky-50 px-2.5 py-1 rounded-md">03 · FORMACIÓN</span>
+          <h3 class="text-lg font-bold text-ink">Talleres y Capacitación In-Company</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Programas a medida para equipos directivos y técnicos en pensamiento estadístico, cultura de datos, Python, Power BI y adopción práctica de inteligencia artificial.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metodología en 3 Pasos -->
+    <section id="metodologia" class="bg-white border-y border-slate-200/80 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-mono uppercase tracking-widest text-cobalt font-semibold mb-2">Proceso</p>
+          <h2 class="text-3xl font-extrabold tracking-tight text-ink">Del problema al impacto en tres fases</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="space-y-2">
+            <p class="text-3xl font-extrabold font-mono text-slate-300">01</p>
+            <h3 class="text-base font-bold text-ink">Diagnóstico de decisión</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Auditamos la pregunta de negocio, la calidad real de tus datos y el costo del error antes de proponer cualquier algoritmo.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-3xl font-extrabold font-mono text-slate-300">02</p>
+            <h3 class="text-base font-bold text-ink">Prototipo y validación rigurosa</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Construimos una solución medible, interpretable y validada estadísticamente con los datos propios de tu operación.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-3xl font-extrabold font-mono text-slate-300">03</p>
+            <h3 class="text-base font-bold text-ink">Transferencia y autonomía</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Documentamos, entregamos herramientas listas para operar y capacitamos a tu equipo para que el valor permanezca dentro de la empresa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Liderazgo y Contacto -->
+    <section id="contacto" class="max-w-5xl mx-auto px-6 py-20 grid md:grid-cols-12 gap-12 items-start">
+      <div class="md:col-span-5 space-y-4">
+        <p class="text-xs font-mono uppercase tracking-widest text-cobalt font-semibold">Liderazgo</p>
+        <h2 class="text-2xl font-extrabold text-ink">Respaldo técnico y científico</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Bachué Labs es fundada y dirigida por <strong>Kevin Andrés Sossa Valencia (Kevin Sossa)</strong>, docente universitario e investigador en Inteligencia Artificial y Procesamiento de Lenguaje Natural.
+        </p>
+        <div class="pt-2 flex flex-col gap-2 text-sm">
+          <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="font-semibold text-cobalt hover:text-navy transition">
+            Perfil de LinkedIn →
+          </a>
+          <a href="https://orcid.org/0009-0001-3664-0558" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-600 hover:text-ink transition">
+            Publicaciones en ORCID →
+          </a>
+          <a href="../" class="font-semibold text-slate-600 hover:text-ink transition">
+            Web personal (kevinsossa.com) →
+          </a>
+        </div>
+      </div>
+
+      <!-- Formulario de Diagnóstico -->
+      <div class="md:col-span-7 bg-white rounded-2xl border border-slate-200 p-8 shadow-sm">
+        <h3 class="text-xl font-bold text-ink">Cuéntanos sobre tu proyecto o equipo</h3>
+        <p class="text-sm text-slate-500 mt-1 mb-6">
+          Responde estos cuatro datos y coordinamos una conversación exploratoria de 25 minutos.
+        </p>
+
+        <!-- Nota: reemplaza action="#" por tu endpoint de Formspree / Web3Forms -->
+        <form id="b2bForm" action="#" method="POST" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Nombre</label>
+              <input type="text" name="name" required placeholder="Tu nombre" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-cobalt" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Correo corporativo</label>
+              <input type="email" name="email" required placeholder="nombre@empresa.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-cobalt" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Organización / Área</label>
+            <input type="text" name="organization" required placeholder="Empresa, universidad o institución" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-cobalt" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">¿Qué desafío quieres abordar?</label>
+            <textarea name="message" rows="4" required placeholder="Ej.: consultoría en analítica, modelo de NLP, taller in-company o conferencia..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-cobalt"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-cobalt transition">
+            Enviar solicitud de diagnóstico
+          </button>
+          <p id="b2bFeedback" class="hidden text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-slate-400 py-8 border-t border-slate-800 text-center text-xs">
+    <p>© <span id="year"></span> Bachué Labs · Iniciativa de <a href="../" class="text-skytech hover:underline">Kevin Sossa | The Data Teacher</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const b2bForm = document.getElementById('b2bForm');
+    const b2bFeedback = document.getElementById('b2bFeedback');
+    b2bForm.addEventListener('submit', (e) => {
+      if (b2bForm.getAttribute('action') === '#') {
+        e.preventDefault();
+        b2bFeedback.textContent = 'Formulario listo. Conecta Formspree o Web3Forms en el atributo action para recibir estas solicitudes directo en tu correo.';
+        b2bFeedback.classList.remove('hidden');
+        b2bForm.reset();
+      }
+    });
+  </script>
+</body>
+</html>
