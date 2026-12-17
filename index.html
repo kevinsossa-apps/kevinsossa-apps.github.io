@@ -7,12 +7,13 @@
   <meta name="description" content="Soy Kevin Sossa (The Data Teacher). Enseño estadística, álgebra lineal, análisis de datos e IA para tomar mejores decisiones. Cursos gratis en YouTube, @data.ks, Club de Datos y Decisiones y Bachué Labs." />
   <meta name="author" content="Kevin Andrés Sossa Valencia" />
   <link rel="canonical" href="https://kevinsossa.com/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
 
   <!-- Open Graph / Redes Sociales -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kevinsossa.com/" />
   <meta property="og:title" content="Kevin Sossa | The Data Teacher — La Ciencia de las Decisiones" />
-  <meta property="og:description" content="Estadística, análisis de datos e IA explicados con rigor y claridad. Cursos en YouTube, @data.ks, Club de Datos y Decisiones y Bachué Labs." />
+  <meta property="og:description" content="Estadística, análisis de datos e IA explicados con rigor técnico y aplicación real. Cursos en YouTube, @data.ks, Club de Datos y Decisiones y Bachué Labs." />
   <meta property="og:image" content="https://kevinsossa.com/assets/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://kevinsossa.com/assets/og-cover.jpg" />
@@ -34,8 +35,9 @@
           },
           colors: {
             ink: '#07132B',
-            navy: '#041436',
-            royal: '#0A2463',
+            navy: '#0A1228',
+            navdeep: '#070F22',
+            royal: '#0E2459',
             cobalt: '#1D4ED8',
             electric: '#2563EB',
             skytech: '#38BDF8',
@@ -78,351 +80,350 @@
   </script>
 
   <style>
+    .nav-bg {
+      background: linear-gradient(90deg, #102454 0%, #0A1634 45%, #091124 100%);
+    }
     .hero-bg {
-      background: radial-gradient(circle at 78% 48%, rgba(236, 72, 153, 0.24) 0%, rgba(37, 99, 235, 0.22) 32%, rgba(4, 20, 54, 0) 64%),
-                  linear-gradient(135deg, #03102B 0%, #07225A 55%, #041436 100%);
+      background:
+        radial-gradient(circle at 76% 52%, rgba(236, 72, 153, 0.16) 0%, rgba(37, 99, 235, 0.14) 30%, rgba(10, 17, 36, 0) 62%),
+        radial-gradient(circle at 12% 18%, rgba(29, 78, 216, 0.34) 0%, rgba(10, 17, 36, 0) 48%),
+        linear-gradient(180deg, #0B193C 0%, #0A1328 55%, #091021 100%);
     }
     .grid-dark {
-      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
-      background-size: 38px 38px;
+      background-image: linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
     }
     .newsletter-card {
-      background: radial-gradient(circle at 18% 50%, rgba(37, 99, 235, 0.26) 0%, rgba(4, 20, 54, 0) 50%),
-                  radial-gradient(circle at 88% 20%, rgba(236, 72, 153, 0.16) 0%, rgba(4, 20, 54, 0) 45%),
-                  #041436;
+      background: radial-gradient(circle at 18% 50%, rgba(37, 99, 235, 0.24) 0%, rgba(9, 16, 33, 0) 50%),
+                  radial-gradient(circle at 88% 20%, rgba(236, 72, 153, 0.16) 0%, rgba(9, 16, 33, 0) 45%),
+                  #091124;
     }
     .underline-gradient {
       background-image: linear-gradient(90deg, #2563EB 0%, #EC4899 100%);
       background-repeat: no-repeat;
-      background-size: 100% 5px;
-      background-position: 0 94%;
+      background-size: 100% 4px;
+      background-position: 0 96%;
       padding-bottom: 4px;
+    }
+    .sub-underline {
+      background-image: linear-gradient(90deg, #38BDF8 0%, #EC4899 100%);
+      background-repeat: no-repeat;
+      background-size: 100% 2px;
+      background-position: 0 100%;
+      padding-bottom: 2px;
+    }
+    .btn-pink-glow {
+      box-shadow: 0 6px 22px -4px rgba(236, 72, 153, 0.45);
     }
   </style>
 </head>
 <body class="bg-white text-ink antialiased selection:bg-pinkdata selection:text-white">
 
-  <!-- NAVEGACIÓN SUPERIOR LIMPIA (ESTILO EDITORIAL) -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
-    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-      <a href="#inicio" class="flex items-center gap-3 group">
-        <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-navy text-white font-mono text-sm font-bold tracking-tight ring-2 ring-pinkdata/40 group-hover:bg-electric transition">KS</span>
-        <div class="leading-tight">
-          <span class="block text-base font-extrabold tracking-tight text-ink">Kevin Sossa</span>
-          <span class="block text-[11px] font-mono uppercase tracking-[0.18em] text-electric">The Data Teacher</span>
-        </div>
+  <!-- =========================================================
+       NAVEGACIÓN OSCURA + LOGO OFICIAL "KS Kevin Sossa | The Data Teacher"
+       ========================================================= -->
+  <header class="sticky top-0 z-50 nav-bg border-b border-white/10 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 h-[74px] flex items-center justify-between">
+      <!-- LOGO KS (Editable aquí o reemplazable por ./assets/logo-ks.svg) -->
+      <a href="#inicio" class="flex items-center gap-3 group" aria-label="Kevin Sossa | The Data Teacher">
+        <span class="font-sans text-[28px] font-bold tracking-[-0.06em] leading-none flex items-center select-none">
+          <span class="text-white">K</span><span class="bg-gradient-to-b from-slate-100 via-blue-300 to-blue-500 bg-clip-text text-transparent">S</span>
+        </span>
+        <span class="text-sm sm:text-[16px] font-semibold tracking-tight text-white">
+          Kevin Sossa <span class="text-slate-400 font-light mx-1">|</span> <span class="font-medium text-slate-100">The Data Teacher</span>
+        </span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-700">
-        <a href="#inicio" class="hover:text-electric transition">Inicio</a>
-        <a href="#como-ayudo" class="hover:text-electric transition">Cursos y Club</a>
-        <a href="./bachue-labs/" class="hover:text-pinkdeep transition">Bachué Labs</a>
-        <a href="#sobre-mi" class="hover:text-electric transition">Sobre mí</a>
-        <a href="#club" class="px-5 py-2.5 rounded-full bg-navy text-white text-xs font-bold hover:bg-pinkdeep transition shadow-sm">Newsletter</a>
+      <!-- Enlaces de navegación con puntos separadores -->
+      <nav class="hidden md:flex items-center gap-3.5 text-[13.5px] font-medium text-slate-300">
+        <a href="#inicio" class="text-blue-400 font-semibold hover:text-white transition">Inicio</a>
+        <span class="text-slate-600 select-none">·</span>
+        <a href="#como-ayudo" class="hover:text-white transition">Cursos</a>
+        <span class="text-slate-600 select-none">·</span>
+        <a href="#club" class="hover:text-white transition">Club</a>
+        <span class="text-slate-600 select-none">·</span>
+        <a href="./bachue-labs/" class="hover:text-white transition">Bachué Labs</a>
+        <span class="text-slate-600 select-none">·</span>
+        <a href="#sobre-mi" class="hover:text-white transition">Sobre mí</a>
+        <a href="#sobre-mi" class="ml-3 px-5 py-2 rounded-full bg-white text-ink text-xs font-bold hover:bg-pinkdata hover:text-white transition shadow-sm">
+          Contacto
+        </a>
       </nav>
 
-      <button id="menuBtn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-ink hover:bg-slate-100">
+      <!-- Botón Menú Móvil -->
+      <button id="menuBtn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-white hover:bg-white/10">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
 
-    <!-- Menú Móvil -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 text-sm font-semibold text-slate-700 shadow-lg">
-      <a href="#inicio" class="block py-1.5 hover:text-electric">Inicio</a>
-      <a href="#como-ayudo" class="block py-1.5 hover:text-electric">¿Cómo te puedo ayudar?</a>
-      <a href="#apps" class="block py-1.5 hover:text-electric">Apps Interactivas</a>
-      <a href="./bachue-labs/" class="block py-1.5 text-pinkdeep">Bachué Labs (Empresas)</a>
-      <a href="#sobre-mi" class="block py-1.5 hover:text-electric">Sobre mí e Investigación</a>
-      <a href="#club" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-navy text-white text-xs font-bold">Unirme al Club gratis</a>
+    <!-- Menú Móvil Desplegable -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-white/10 bg-[#081229] px-6 py-4 space-y-3 text-sm font-medium text-slate-200 shadow-xl">
+      <a href="#inicio" class="block py-1.5 text-blue-400 font-semibold">Inicio</a>
+      <a href="#como-ayudo" class="block py-1.5 hover:text-white">Cursos</a>
+      <a href="#club" class="block py-1.5 hover:text-white">Club de Datos y Decisiones</a>
+      <a href="#apps" class="block py-1.5 hover:text-white">Apps Interactivas</a>
+      <a href="./bachue-labs/" class="block py-1.5 text-pink-400 font-semibold">Bachué Labs</a>
+      <a href="#sobre-mi" class="block py-1.5 hover:text-white">Sobre mí</a>
+      <a href="#sobre-mi" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-white text-ink text-xs font-bold">Contacto</a>
     </div>
   </header>
 
   <main>
     <!-- =========================================================
-         BLOQUE 1: HERO AZUL PROFUNDO + ACENTO ROSA + RETRATO CIRCULAR
+         BLOQUE 1: HERO (COMPOSICIÓN EXACTA CON assets/hero-kevin.png)
          ========================================================= -->
     <section id="inicio" class="hero-bg relative overflow-hidden text-white">
       <div class="grid-dark absolute inset-0 pointer-events-none"></div>
 
-      <div class="relative max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-12 gap-12 items-center">
-        <!-- Texto Hero Izquierda -->
-        <div class="md:col-span-7 space-y-6">
-          <p class="text-xs sm:text-sm font-mono uppercase tracking-[0.22em] text-skytech font-semibold">
-            SOY KEVIN SOSSA <span class="text-pinkdata mx-1.5">|</span> THE DATA TEACHER
+      <div class="relative max-w-6xl mx-auto px-6 py-12 md:py-16 lg:py-20 grid md:grid-cols-12 gap-8 lg:gap-6 items-center">
+        <!-- Columna Izquierda: Texto Hero -->
+        <div class="md:col-span-6 lg:col-span-6 space-y-5 z-10">
+          <p class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.18em] font-semibold">
+            <span class="text-blue-400">SOY KEVIN SOSSA</span>
+            <span class="text-slate-500 mx-1.5">|</span>
+            <span class="text-pinkdata">THE DATA TEACHER</span>
           </p>
 
-          <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight leading-[1.12]">
-            Me dedico a ayudarte a entender los datos.
-
-            <span class="inline-block mt-3 px-4 py-1.5 rounded-lg bg-gradient-to-r from-electric via-blue-600 to-pinkdata text-white shadow-lg shadow-pinkdata/20">
-             Decide con criterio.
+          <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.14]">
+           Me dedico a ayudarte a entender los datos.
+            <span class="inline-block mt-2.5 px-4 py-1.5 rounded-lg bg-gradient-to-r from-pinkdeep via-pinkdata to-pink-500 text-white shadow-lg shadow-pinkdata/30">
+              Para que decidas con criterio.
             </span>
           </h1>
 
-          <p class="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-xl">
-            Estadística, análisis de datos e inteligencia artificial explicados con rigor técnico y aplicación real para tu carrera, tu investigación y tu empresa.
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-lg pt-1">
+            <span class="sub-underline text-slate-100 font-medium">Estadística, análisis de datos e inteligencia artificial</span> explicados con rigor técnico y aplicación real.
           </p>
 
-          <div class="pt-3 flex flex-wrap items-center gap-4">
-            <a href="#como-ayudo" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-navy font-extrabold text-sm hover:bg-pinkdata hover:text-white transition shadow-lg shadow-black/20">
-              Empezar
+          <div class="pt-3 flex flex-wrap items-center gap-5">
+            <a href="#como-ayudo" class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-white text-ink font-extrabold text-sm hover:bg-pinkdata hover:text-white transition btn-pink-glow">
+              Empezar ahora
             </a>
             <a href="#club" class="inline-flex items-center gap-2 text-sm font-semibold text-skytech hover:text-white transition">
-              Unirme al Club gratis <span aria-hidden="true">→</span>
+              Unirme al Club <span aria-hidden="true">→</span>
             </a>
           </div>
         </div>
 
-        <!-- Retrato Circular Derecha con Disco Azul-Rosa y Curva Normal -->
-        <div class="md:col-span-5 flex justify-center md:justify-end">
-          <div class="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center">
-            <!-- Halo exterior difuso -->
-            <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-electric via-skytech to-pinkdata blur-2xl opacity-45"></div>
+        <!-- Columna Derecha: Imagen Hero con círculo azul-rosa, curva normal y Kevin -->
+        <div class="md:col-span-6 lg:col-span-6 flex justify-center md:justify-end relative">
+          <img
+            src="./assets/hero-kevin.png"
+            alt="Kevin Sossa — The Data Teacher con curva de distribución normal"
+            class="w-full max-w-[490px] lg:max-w-[540px] h-auto select-none pointer-events-none"
+          />
+        </div>
+      </div>
 
-            <!-- Disco circular azul a rosa con curva de distribución sutil -->
-            <div class="relative w-full h-full rounded-full p-1.5 bg-gradient-to-tr from-skytech via-electric to-pinkdata shadow-2xl">
-              <div class="relative w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-electric via-blue-700 to-pinkdeep">
-                <!-- Curva estadística decorativa detrás -->
-                <svg viewBox="0 0 400 400" class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" fill="none">
-                  <path d="M20 310 C 110 310, 145 120, 200 120 C 255 120, 290 310, 380 310" stroke="#FFFFFF" stroke-width="3" />
-                  <line x1="200" y1="120" x2="200" y2="310" stroke="#F472B6" stroke-dasharray="6 6" stroke-width="2" />
+      <!-- =========================================================
+           BLOQUE 2: TARJETA OSCURA DE NEWSLETTER (INTEGRADA AL CIERRE DEL HERO)
+           ========================================================= -->
+      <div id="club" class="relative max-w-5xl mx-auto px-6 pb-16 pt-2">
+        <div class="rounded-[24px] p-[1.5px] bg-gradient-to-r from-electric/80 via-skytech/40 to-pinkdata/90 shadow-2xl shadow-black/40">
+          <div class="newsletter-card rounded-[22.5px] px-7 py-10 sm:px-12 sm:py-12 grid md:grid-cols-12 gap-8 items-center text-white">
+
+            <!-- Ilustración Sobre Azul + Campana con Badge Rosa "1" -->
+            <div class="md:col-span-5 flex justify-center">
+              <div class="relative w-48 h-48 flex items-center justify-center">
+                <div class="absolute inset-4 rounded-full bg-electric/25 blur-2xl"></div>
+                <svg viewBox="0 0 220 200" class="relative w-44 h-44 drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="envBody" x1="25" y1="65" x2="180" y2="175" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#60A5FA" />
+                      <stop offset="1" stop-color="#1D4ED8" />
+                    </linearGradient>
+                    <linearGradient id="envFlap" x1="30" y1="60" x2="180" y2="130" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#93C5FD" />
+                      <stop offset="1" stop-color="#2563EB" />
+                    </linearGradient>
+                    <linearGradient id="pinkBadge" x1="145" y1="22" x2="195" y2="72" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#F472B6" />
+                      <stop offset="1" stop-color="#DB2777" />
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="105" cy="176" rx="70" ry="12" fill="#020817" fill-opacity="0.6" />
+                  <g transform="rotate(-7 105 115)">
+                    <rect x="26" y="64" width="152" height="102" rx="18" fill="url(#envBody)" />
+                    <path d="M32 72 L102 124 L172 72" stroke="#DBEAFE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="url(#envFlap)" fill-opacity="0.65" />
+                    <path d="M34 158 L82 114 M170 158 L122 114" stroke="#1E3A8A" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" />
+                  </g>
+                  <circle cx="170" cy="54" r="24" fill="url(#pinkBadge)" stroke="#091124" stroke-width="4" />
+                  <text x="170" y="62" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">1</text>
+                  <circle cx="48" cy="48" r="5" fill="#38BDF8" fill-opacity="0.85" />
+                  <circle cx="188" cy="134" r="4" fill="#F472B6" fill-opacity="0.85" />
                 </svg>
-                <img
-                  src="./assets/foto-kevin-hero.jpg"
-                  alt="Kevin Sossa — The Data Teacher"
-                  class="relative z-10 w-full h-full object-cover object-top"
+              </div>
+            </div>
+
+            <!-- Formulario Club de Datos y Decisiones -->
+            <div class="md:col-span-7 space-y-4">
+              <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+                Entra en mi <span class="text-skytech">Club de Datos y Decisiones</span> gratis
+              </h2>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Lecciones semanales, recursos y retos prácticos de estadística, análisis de datos y ciencia de las decisiones directamente en tu bandeja de entrada.
+              </p>
+
+              <!-- Reemplaza action="#" por tu endpoint de Beehiiv, Kit (ConvertKit) o Brevo -->
+              <form id="newsletterForm" action="#" method="POST" class="space-y-3 pt-1">
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="Tu correo electrónico"
+                  class="w-full px-4 py-3 rounded-xl bg-white/5 border border-slate-600/80 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-pinkdata focus:ring-2 focus:ring-pinkdata/40 transition"
                 />
-              </div>
+                <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer select-none">
+                  <input type="checkbox" required class="mt-0.5 rounded border-slate-500 accent-pinkdata" />
+                  <span>Acepto las políticas de privacidad y recibir contenido educativo de Kevin Sossa.</span>
+                </label>
+                <div class="pt-1">
+                  <button
+                    type="submit"
+                    class="px-8 py-3 rounded-full bg-white text-ink font-extrabold text-sm hover:bg-pinkdata hover:text-white transition btn-pink-glow"
+                  >
+                    Suscribirse
+                  </button>
+                </div>
+                <p id="newsletterFeedback" class="hidden text-xs font-medium text-skytech bg-slate-900/90 border border-skytech/30 rounded-lg px-3.5 py-2.5"></p>
+              </form>
             </div>
 
-            <!-- Etiqueta técnica flotante -->
-            <div class="absolute -bottom-3 left-2 sm:left-4 z-20 px-4 py-2 rounded-full bg-navy/95 border border-pinkdata/50 backdrop-blur-md shadow-xl flex items-center gap-2">
-              <span class="h-2.5 w-2.5 rounded-full bg-pinkdata animate-pulse"></span>
-              <span class="font-mono text-xs font-semibold text-white">X ~ N(μ, σ)</span>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         BLOQUE 2: TARJETA OSCURA DE NEWSLETTER (CLUB DE DATOS Y DECISIONES)
+         BLOQUE 3: 4 TARJETAS DE IMPACTO
          ========================================================= -->
-    <section id="club" class="max-w-5xl mx-auto px-6 py-16 md:py-20">
-      <div class="rounded-[28px] p-[1.5px] bg-gradient-to-r from-electric/70 via-skytech/50 to-pinkdata/80 shadow-2xl shadow-navy/15">
-        <div class="newsletter-card rounded-[26.5px] px-7 py-10 sm:px-12 sm:py-14 grid md:grid-cols-12 gap-10 items-center text-white">
-
-          <!-- Ilustración Sobre Azul + Campana con Badge Rosa (SVG vectorial nítido) -->
-          <div class="md:col-span-5 flex justify-center">
-            <div class="relative w-52 h-52 flex items-center justify-center">
-              <div class="absolute inset-4 rounded-full bg-electric/25 blur-2xl"></div>
-              <svg viewBox="0 0 220 200" class="relative w-48 h-48 drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="envBody" x1="25" y1="65" x2="180" y2="175" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#60A5FA" />
-                    <stop offset="1" stop-color="#1D4ED8" />
-                  </linearGradient>
-                  <linearGradient id="envFlap" x1="30" y1="60" x2="180" y2="130" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#93C5FD" />
-                    <stop offset="1" stop-color="#2563EB" />
-                  </linearGradient>
-                  <linearGradient id="pinkBadge" x1="145" y1="22" x2="195" y2="72" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#F472B6" />
-                    <stop offset="1" stop-color="#DB2777" />
-                  </linearGradient>
-                </defs>
-                <!-- Sombra suave -->
-                <ellipse cx="105" cy="176" rx="70" ry="12" fill="#020817" fill-opacity="0.55" />
-                <!-- Sobre inclinado -->
-                <g transform="rotate(-7 105 115)">
-                  <rect x="26" y="64" width="152" height="102" rx="18" fill="url(#envBody)" />
-                  <path d="M32 72 L102 124 L172 72" stroke="#DBEAFE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="url(#envFlap)" fill-opacity="0.65" />
-                  <path d="M34 158 L82 114 M170 158 L122 114" stroke="#1E3A8A" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" />
-                </g>
-                <!-- Notificación Rosa "1" -->
-                <circle cx="170" cy="54" r="24" fill="url(#pinkBadge)" stroke="#041436" stroke-width="4" />
-                <text x="170" y="62" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">1</text>
-                <!-- Curva mini de brillo -->
-                <circle cx="48" cy="48" r="5" fill="#38BDF8" fill-opacity="0.85" />
-                <circle cx="188" cy="134" r="4" fill="#F472B6" fill-opacity="0.85" />
-              </svg>
-            </div>
-          </div>
-
-          <!-- Formulario de Suscripción -->
-          <div class="md:col-span-7 space-y-5">
-            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Entra en mi <span class="text-skytech">Club de Datos y Decisiones</span> gratis
-            </h2>
-            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Recibe mis escritos semanales, retos prácticos, recursos abiertos y nuevas aplicaciones interactivas sobre estadística, análisis de datos, deporte y ciencia de las decisiones.
-            </p>
-
-            <!-- Reemplaza action="#" por tu URL de Beehiiv, Kit (ConvertKit) o Brevo -->
-            <form id="newsletterForm" action="#" method="POST" class="space-y-3.5 pt-1">
-              <input
-                type="email"
-                name="email"
-                required
-                placeholder="Email"
-                class="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-slate-600/80 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-pinkdata focus:ring-2 focus:ring-pinkdata/40 transition"
-              />
-              <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer select-none">
-                <input type="checkbox" required class="mt-0.5 rounded border-slate-500 accent-pinkdata" />
-                <span>Acepto las políticas de privacidad y recibir correos educativos de Kevin Sossa (puedes darte de baja en un clic).</span>
-              </label>
-              <div class="pt-1">
-                <button
-                  type="submit"
-                  class="px-8 py-3.5 rounded-xl bg-white text-navy font-extrabold text-sm hover:bg-pinkdata hover:text-white transition shadow-lg"
-                >
-                  Suscribirse
-                </button>
-              </div>
-              <p id="newsletterFeedback" class="hidden text-xs font-medium text-skytech bg-slate-900/90 border border-skytech/30 rounded-lg px-3.5 py-2.5"></p>
-            </form>
-          </div>
-
+    <section class="bg-surface/70 border-b border-slate-200/70 py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">
+            Entender los datos es lo único que necesitas<br class="hidden sm:inline" />
+            para mejorar <span class="underline-gradient">todas tus decisiones</span>
+          </h2>
         </div>
-      </div>
-    </section>
 
-    <!-- =========================================================
-         BLOQUE 3: 4 TARJETAS DE IMPACTO (BENEFICIOS EN TODAS TUS DECISIONES)
-         ========================================================= -->
-    <section class="max-w-6xl mx-auto px-6 py-12 md:py-16">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">
-          Entender los datos es lo único que necesitas<br class="hidden sm:inline" />
-          para mejorar <span class="underline-gradient">todas tus decisiones</span>
-        </h2>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <!-- Card 1 -->
-        <article class="bg-surface rounded-2xl p-7 border border-slate-200/70 hover:border-electric/40 hover:shadow-md transition">
-          <div class="flex items-center gap-3.5 mb-4">
-            <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center text-electric shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Card 1 -->
+          <article class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-electric/50 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-ink mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2zM16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
               </svg>
             </div>
-            <h3 class="text-lg font-extrabold text-ink leading-snug">Vida profesional</h3>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Destaca en tu rol, defiende tus ideas con evidencia estadística, domina herramientas analíticas y conviértete en un profesional indispensable.
-          </p>
-        </article>
+            <h3 class="text-base font-extrabold text-ink mb-2">Vida profesional</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Destaca en tu rol, toma decisiones con rigor técnico, domina la analítica y conviértete en un profesional indispensable.
+            </p>
+          </article>
 
-        <!-- Card 2 -->
-        <article class="bg-surface rounded-2xl p-7 border border-slate-200/70 hover:border-pinkdata/40 hover:shadow-md transition">
-          <div class="flex items-center gap-3.5 mb-4">
-            <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center text-pinkdeep shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <!-- Card 2 -->
+          <article class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-pinkdata/50 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-ink mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
               </svg>
             </div>
-            <h3 class="text-lg font-extrabold text-ink leading-snug">Academia e investigación</h3>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Aprende estadística y álgebra lineal desde la intuición real. Impulsa tus proyectos, tesis y trabajos en IA con solidez metodológica.
-          </p>
-        </article>
+            <h3 class="text-base font-extrabold text-ink mb-2">Academia e Investigación</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Impulsa tu investigación, publica en NLP/IA con solidez estadística y conecta el aula con problemas reales.
+            </p>
+          </article>
 
-        <!-- Card 3 -->
-        <article class="bg-surface rounded-2xl p-7 border border-slate-200/70 hover:border-electric/40 hover:shadow-md transition">
-          <div class="flex items-center gap-3.5 mb-4">
-            <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center text-electric shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <!-- Card 3 -->
+          <article class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-electric/50 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-ink mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="9" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4m0 10v4M3 12h4m10 0h4M6.5 6.5l3 3m5 5l3 3m0-11l-3 3m-5 5l-3 3" />
               </svg>
             </div>
-            <h3 class="text-lg font-extrabold text-ink leading-snug">Deporte con datos</h3>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Entiende qué hay detrás del marcador: probabilidades, rendimiento, varianza y azar explicados con <em>Sports Analytics</em> en <strong>@data.ks</strong>.
-          </p>
-        </article>
+            <h3 class="text-base font-extrabold text-ink mb-2">Deporte con Datos</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Entiende el rendimiento, las probabilidades y el azar en el deporte usando <em>Sports Analytics</em> (<strong>@data.ks</strong>).
+            </p>
+          </article>
 
-        <!-- Card 4 -->
-        <article class="bg-surface rounded-2xl p-7 border border-slate-200/70 hover:border-pinkdata/40 hover:shadow-md transition">
-          <div class="flex items-center gap-3.5 mb-4">
-            <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center text-pinkdeep shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <!-- Card 4 -->
+          <article class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-pinkdata/50 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-ink mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7" />
               </svg>
             </div>
-            <h3 class="text-lg font-extrabold text-ink leading-snug">Negocios y consultoría</h3>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Convierte datos dispersos en estrategias medibles, modelos de IA interpretables y decisiones rentables con respaldo de <strong>Bachué Labs</strong>.
-          </p>
-        </article>
+            <h3 class="text-base font-extrabold text-ink mb-2">Negocios y Consultoría</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Transforma datos complejos en decisiones estratégicas, optimiza procesos y asesora organizaciones con <strong>Bachué Labs</strong>.
+            </p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- =========================================================
-         BLOQUE 4: ¿CÓMO TE PUEDO AYUDAR? (TARJETA DESTACADA DE YOUTUBE)
+         BLOQUE 4: ¿CÓMO TE PUEDO AYUDAR? — CONTENIDO GRATUITO (CON assets/bloque4-youtube.png)
          ========================================================= -->
-    <section id="como-ayudo" class="max-w-6xl mx-auto px-6 py-16 md:py-20 space-y-8">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink">
-          ¿Cómo te puedo ayudar?
-        </h2>
-      </div>
-
-      <!-- 4A. Contenido Gratuito — YouTube (con tu foto real en el tablero) -->
-      <article class="bg-surface rounded-[28px] border border-slate-200/80 p-8 sm:p-12 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-6 space-y-5">
-          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-mono font-semibold text-electric">
-            01 · Contenido gratuito
-          </span>
-          <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink">
-            Cursos completos en YouTube
-          </h3>
-          <p class="text-base text-slate-700 leading-relaxed">
-            <strong class="text-electric">En mi canal de YouTube</strong> comparto cursos gratuitos y estructurados de Estadística, Probabilidad, Álgebra Lineal, Python y analítica aplicada.
-          </p>
-          <p class="text-base text-slate-700 leading-relaxed">
-            Explicaciones paso a paso, intuición matemática y herramientas interactivas <strong class="text-pinkdeep">condensadas en clases claras y de alta calidad</strong> para que domines los datos desde los fundamentos hasta la práctica.
-          </p>
-          <div class="pt-3">
-            <a href="https://www.youtube.com/@KevinSossa-TheDataTeacher" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-navy text-white font-bold text-sm hover:bg-electric transition shadow-md">
-              Mi canal de YouTube
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
+    <section id="como-ayudo" class="bg-white">
+      <!-- 4A. Bloque YouTube a ancho editorial limpio sobre blanco puro para fusión perfecta -->
+      <div class="max-w-6xl mx-auto px-6 pt-16 md:pt-20">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink">
+            ¿Cómo te puedo ayudar?
+          </h2>
         </div>
 
-        <div class="lg:col-span-6 flex justify-center lg:justify-end">
-          <div class="relative w-full max-w-md">
-            <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-electric/25 via-skytech/20 to-pinkdata/30 blur-lg"></div>
+        <article class="bg-white rounded-[28px] border border-slate-200/70 shadow-sm overflow-hidden grid lg:grid-cols-12 gap-6 items-end">
+          <!-- Texto Izquierda -->
+          <div class="lg:col-span-5 p-8 sm:p-10 lg:p-12 self-center space-y-5">
+            <p class="text-xs font-mono uppercase tracking-widest text-slate-500 font-semibold">
+              Contenido gratuito
+            </p>
+            <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">
+              Cursos completos en YouTube
+            </h3>
+            <p class="text-base text-slate-600 leading-relaxed">
+              <strong class="text-electric">En mi canal</strong> comparto cursos estructurados de Estadística, Probabilidad y Álgebra Lineal, acompañados de aplicaciones interactivas de código abierto.
+            </p>
+            <p class="text-base text-slate-600 leading-relaxed">
+              Lecciones paso a paso, explicaciones intuitivas y herramientas prácticas <strong class="text-pinkdeep">para dominar la ciencia de las decisiones</strong>.
+            </p>
+            <div class="pt-2">
+              <a href="https://www.youtube.com/@KevinSossa-TheDataTeacher" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-navy text-white font-bold text-sm border border-pinkdata/60 hover:bg-pinkdeep transition btn-pink-glow">
+                Mi canal de YouTube
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Imagen Derecha: Kevin en el tablero + curvas rosa/azul + iconos de gráficos -->
+          <div class="lg:col-span-7 flex justify-center lg:justify-end pt-4 lg:pt-8 px-4 lg:px-0">
             <img
-              src="./assets/foto.jpg"
-              alt="Kevin Sossa explicando la distribución normal en el tablero"
-              class="relative rounded-2xl w-full aspect-[4/3] object-cover object-center shadow-xl border-2 border-white"
+              src="./assets/bloque4-youtube.png"
+              alt="Kevin Sossa explicando la distribución normal en el tablero con gráficas estadísticas"
+              class="w-full max-w-[640px] h-auto object-contain block"
             />
           </div>
-        </div>
-      </article>
+        </article>
+      </div>
 
-      <!-- 4B. Datos y Deporte (@data.ks) + Club de Datos y Decisiones (2 columnas equilibradas) -->
-      <div class="grid lg:grid-cols-2 gap-8">
-        <!-- Instagram @data.ks -->
-        <article class="bg-surface rounded-[28px] border border-slate-200/80 p-8 sm:p-10 flex flex-col justify-between space-y-6">
-          <div class="space-y-4">
+      <!-- 4B. Datos y Deporte (@data.ks) + Club de Datos y Decisiones -->
+      <div class="max-w-6xl mx-auto px-6 py-10 grid lg:grid-cols-2 gap-6">
+        <article class="bg-surface rounded-[24px] border border-slate-200/80 p-8 sm:p-10 flex flex-col justify-between space-y-6">
+          <div class="space-y-3.5">
             <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-pinkdata/30 text-xs font-mono font-semibold text-pinkdeep">
               02 · Instagram @data.ks
             </span>
             <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink">
               Datos y Deporte (Sports Analytics)
             </h3>
-            <p class="text-base text-slate-700 leading-relaxed">
+            <p class="text-base text-slate-600 leading-relaxed">
               Donde la estadística se vuelve conversación diaria. En <strong class="text-pinkdeep">@data.ks</strong> analizo rendimiento deportivo, probabilidades y decisiones bajo incertidumbre en Reels y carruseles directos al grano.
             </p>
           </div>
@@ -433,16 +434,15 @@
           </div>
         </article>
 
-        <!-- Club de Datos y Decisiones -->
-        <article class="bg-surface rounded-[28px] border border-slate-200/80 p-8 sm:p-10 flex flex-col justify-between space-y-6">
-          <div class="space-y-4">
+        <article class="bg-surface rounded-[24px] border border-slate-200/80 p-8 sm:p-10 flex flex-col justify-between space-y-6">
+          <div class="space-y-3.5">
             <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-electric/30 text-xs font-mono font-semibold text-electric">
               03 · Comunidad B2C
             </span>
             <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink">
               Club de Datos y Decisiones
             </h3>
-            <p class="text-base text-slate-700 leading-relaxed">
+            <p class="text-base text-slate-600 leading-relaxed">
               La <strong class="text-electric">Comunidad de Estadística y Ciencia de las Decisiones</strong>. Retos reales con datasets, rutas guiadas de cursos, sesiones en vivo y aplicaciones web abiertas para aprender practicando.
             </p>
           </div>
@@ -460,142 +460,158 @@
       <!-- =========================================================
            BLOQUE 5: BACHUÉ LABS — CONSULTORÍA DE DATOS PARA EMPRESAS
            ========================================================= -->
-      <article class="relative overflow-hidden rounded-[28px] bg-navy text-white p-9 sm:p-14 text-center border border-slate-800 shadow-2xl">
-        <div class="grid-dark absolute inset-0 pointer-events-none"></div>
-        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-pinkdata/20 blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-electric/25 blur-3xl pointer-events-none"></div>
+      <div class="max-w-6xl mx-auto px-6 pb-16">
+        <article class="relative overflow-hidden rounded-[28px] bg-navy text-white p-10 sm:p-14 text-center border border-slate-800 shadow-2xl">
+          <div class="grid-dark absolute inset-0 pointer-events-none"></div>
+          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-pinkdata/20 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-electric/25 blur-3xl pointer-events-none"></div>
 
-        <div class="relative max-w-2xl mx-auto space-y-5">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-pinkdata/40 text-xs font-mono uppercase tracking-widest text-skytech">
-            04 · Consultoría B2B & Formación In-Company
-          </span>
-          <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Bachué Labs — Consultoría de Datos para Empresas
-          </h3>
-          <p class="text-base text-slate-300 leading-relaxed">
-            Transformamos datos complejos en decisiones estratégicas y medibles. Analítica avanzada, ciencia de datos, inteligencia artificial aplicada (NLP) y capacitación a medida para equipos organizacionales.
-          </p>
-          <div class="pt-3">
-            <a href="./bachue-labs/" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-navy font-extrabold text-sm ring-2 ring-pinkdata hover:bg-pinkdata hover:text-white transition shadow-lg shadow-pinkdata/25">
-              Conocer Bachué Labs →
-            </a>
+          <div class="relative max-w-2xl mx-auto space-y-5">
+            <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+              Bachué Labs — Consultoría de Datos para Empresas
+            </h3>
+            <p class="text-base text-slate-300 leading-relaxed">
+              Transformamos datos complejos en decisiones estratégicas. Analítica avanzada, ciencia de datos, inteligencia artificial (NLP) y capacitación <em>in-company</em> para organizaciones.
+            </p>
+            <div class="pt-3">
+              <a href="./bachue-labs/" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-navy text-white font-bold text-sm border-2 border-pinkdata hover:bg-pinkdata transition btn-pink-glow">
+                Conocer Bachué Labs
+              </a>
+            </div>
           </div>
-        </div>
-      </article>
+        </article>
+      </div>
     </section>
 
     <!-- =========================================================
-         LABORATORIO INTERACTIVO DE APPS (PALETA AZUL + ROSA)
+         SECCIÓN 6: LABORATORIO ABIERTO (CONSERVADA COMO PEDISTE)
          ========================================================= -->
-    <section id="apps" class="bg-surface border-y border-slate-200/80 py-20">
+    <section id="apps" class="bg-white border-t border-slate-200/80 py-20">
       <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-5 space-y-4">
-          <p class="text-xs font-mono uppercase tracking-widest text-pinkdeep font-semibold">Laboratorio abierto</p>
-          <h2 class="text-3xl font-extrabold tracking-tight text-ink">Aprende viendo cómo se comportan los datos</h2>
+          <p class="text-xs font-mono uppercase tracking-widest text-electric font-semibold flex items-center gap-2">
+            LABORATORIO ABIERTO
+            <span class="h-1.5 w-1.5 rounded-full bg-pinkdata"></span>
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">
+            Aprende viendo cómo se comportan los datos
+          </h2>
           <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Construyo aplicaciones web interactivas en <strong>kevinsossa-apps</strong> para que experimentes con distribuciones de probabilidad, intervalos de confianza y álgebra lineal directamente desde el navegador.
+            La estadística no se memoriza: se experimenta. Construyo aplicaciones web interactivas de código abierto para que manipules distribuciones, pruebas de hipótesis y matrices directamente desde el navegador.
           </p>
           <div class="pt-2 flex flex-wrap gap-3">
-            <a href="https://github.com/kevinsossa-apps" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full bg-navy text-white text-xs font-bold hover:bg-electric transition">
-              Ver apps en GitHub →
+            <a href="https://github.com/kevinsossa-apps" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-navy text-white text-xs font-bold border border-pinkdata/40 hover:bg-electric transition shadow-md">
+              Ver organización en GitHub
             </a>
-            <a href="https://kevinsossa.medium.com/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full bg-white border border-slate-300 text-ink text-xs font-bold hover:border-pinkdata hover:text-pinkdeep transition">
-              Guías en Medium
+            <a href="https://www.youtube.com/@KevinSossa-TheDataTeacher" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white border border-slate-300 text-ink text-xs font-bold hover:border-pinkdata hover:text-pinkdeep transition">
+              Ver tutoriales en YouTube
             </a>
           </div>
         </div>
 
-        <!-- Explorador Interactivo de Distribución Normal -->
-        <div class="lg:col-span-7 bg-navy rounded-3xl p-6 sm:p-7 text-white border border-slate-800 shadow-xl">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-            <div>
-              <p class="text-xs font-mono text-skytech uppercase tracking-wider">App interactiva</p>
-              <h3 class="text-base font-bold">Distribución Normal X ~ N(μ, σ²)</h3>
+        <!-- Demo Interactiva: Explorador de Distribución Normal -->
+        <div class="lg:col-span-7 rounded-2xl p-[1.5px] bg-gradient-to-br from-electric/50 via-slate-800 to-pinkdata/70 shadow-2xl">
+          <div class="bg-[#091124] rounded-[14.5px] p-6 sm:p-7 text-white">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div>
+                <p class="text-xs font-mono text-skytech uppercase tracking-wider">DEMO INTERACTIVA</p>
+                <h3 class="text-base sm:text-lg font-bold">Explorador de Distribución Normal N(μ, σ²)</h3>
+              </div>
+              <span id="probBadge" class="px-3.5 py-1 rounded-full bg-pinkdata/15 border border-pinkdata/50 font-mono text-xs text-pink-300 font-semibold">
+                P(X ≤ 1.0) = 84.13%
+              </span>
             </div>
-            <span id="probBadge" class="px-3.5 py-1 rounded-full bg-pinkdata/20 border border-pinkdata/50 font-mono text-xs text-pink-200 font-semibold">
-              P(X ≤ 1.0) = 84.13%
-            </span>
-          </div>
 
-          <canvas id="normalChart" width="580" height="205" class="w-full h-44 rounded-xl bg-slate-950/70 border border-slate-800"></canvas>
+            <canvas id="normalChart" width="580" height="205" class="w-full h-44 rounded-xl bg-[#050A18] border border-slate-800/90"></canvas>
 
-          <div class="grid sm:grid-cols-3 gap-4 mt-5 text-xs">
-            <label class="block">
-              <div class="flex justify-between font-mono text-slate-300 mb-1">
-                <span>Media (μ)</span><span id="muVal">0.0</span>
-              </div>
-              <input id="muSlider" type="range" min="-2" max="2" step="0.1" value="0" class="w-full accent-sky-400" />
-            </label>
-            <label class="block">
-              <div class="flex justify-between font-mono text-slate-300 mb-1">
-                <span>Desv. Est. (σ)</span><span id="sigmaVal">1.0</span>
-              </div>
-              <input id="sigmaSlider" type="range" min="0.5" max="2.0" step="0.1" value="1.0" class="w-full accent-sky-400" />
-            </label>
-            <label class="block">
-              <div class="flex justify-between font-mono text-slate-300 mb-1">
-                <span>Corte (x)</span><span id="xVal">1.0</span>
-              </div>
-              <input id="xSlider" type="range" min="-3.5" max="3.5" step="0.1" value="1.0" class="w-full accent-pink-500" />
-            </label>
+            <div class="grid sm:grid-cols-3 gap-4 mt-5 text-xs">
+              <label class="block">
+                <div class="flex justify-between font-mono text-slate-300 mb-1.5">
+                  <span>Media (μ)</span><span id="muVal">0.0</span>
+                </div>
+                <input id="muSlider" type="range" min="-2" max="2" step="0.1" value="0" class="w-full accent-sky-400" />
+              </label>
+              <label class="block">
+                <div class="flex justify-between font-mono text-slate-300 mb-1.5">
+                  <span>Desv. Est. (σ)</span><span id="sigmaVal">1.0</span>
+                </div>
+                <input id="sigmaSlider" type="range" min="0.5" max="2.0" step="0.1" value="1.0" class="w-full accent-sky-400" />
+              </label>
+              <label class="block">
+                <div class="flex justify-between font-mono text-slate-300 mb-1.5">
+                  <span>Corte (x)</span><span id="xVal">1.0</span>
+                </div>
+                <input id="xSlider" type="range" min="-3.5" max="3.5" step="0.1" value="1.0" class="w-full accent-pink-500" />
+              </label>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SOBRE MÍ, INVESTIGACIÓN Y CONFERENCIAS
+         SECCIÓN 7: SOBRE MÍ & TRAYECTORIA + CONFERENCIAS (CONSERVADA)
          ========================================================= -->
-    <section id="sobre-mi" class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-12 gap-12 items-start">
-      <div class="md:col-span-7 space-y-5">
-        <p class="text-xs font-mono uppercase tracking-widest text-electric font-semibold">Sobre mí & Respaldo Científico</p>
-        <h2 class="text-3xl font-extrabold tracking-tight text-ink">Rigor académico con vocación práctica</h2>
-        <p class="text-slate-600 leading-relaxed">
-          Soy <strong class="text-ink">Kevin Andrés Sossa Valencia (Kevin Sossa)</strong>, docente universitario e investigador en Inteligencia Artificial y Procesamiento de Lenguaje Natural (NLP). Conecto el aula y la investigación científica con los problemas reales que enfrentan analistas, estudiantes y líderes de negocio.
-        </p>
-        <p class="text-slate-600 leading-relaxed">
-          Creo en una enseñanza honesta de los datos: sin humo ni cajas negras. Por eso publico cursos abiertos en YouTube, ensayos en <a href="https://kevinsossa.medium.com/" target="_blank" rel="noopener noreferrer" class="text-electric font-semibold hover:underline">Medium</a>, análisis deportivos en <a href="https://www.instagram.com/data.ks" target="_blank" rel="noopener noreferrer" class="text-pinkdeep font-semibold hover:underline">@data.ks</a> y lidero <strong>Bachué Labs</strong>.
-        </p>
+    <section id="sobre-mi" class="bg-white border-t border-slate-200/80 py-20">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-start">
+        <div class="md:col-span-7 space-y-5">
+          <p class="text-xs font-mono uppercase tracking-widest text-electric font-semibold">SOBRE MÍ & TRAYECTORIA</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">
+            Rigor académico con vocación práctica
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            Soy <strong class="text-ink">Kevin Andrés Sossa Valencia</strong>, docente universitario e investigador en Inteligencia Artificial y Procesamiento de Lenguaje Natural (NLP). Mi trabajo conecta el aula universitaria y la investigación científica con los problemas reales que enfrentan analistas, estudiantes y líderes empresariales.
+          </p>
+          <p class="text-slate-600 leading-relaxed">
+            Creo en una enseñanza honesta de los datos: sin fórmulas vacías ni promesas mágicas de IA. Por eso construyo recursos abiertos en YouTube, escribo en <a href="https://kevinsossa.medium.com/" target="_blank" rel="noopener noreferrer" class="text-electric font-semibold hover:underline">Medium</a>, divulgo el pensamiento estadístico a través del deporte en <strong class="text-ink">@data.ks</strong>, lidero el <strong class="text-ink">Club de Datos y Decisiones</strong> y acompaño a organizaciones desde <strong class="text-ink">Bachué Labs</strong>.
+          </p>
 
-        <!-- Perfiles Académicos Oficiales -->
-        <div class="pt-3">
-          <p class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">Producción científica e identificadores oficiales</p>
-          <div class="flex flex-wrap gap-2.5">
-            <a href="https://orcid.org/0009-0001-3664-0558" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-surface border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition">
-              ORCID · 0009-0001-3664-0558
-            </a>
-            <a href="https://scholar.google.com/citations?user=3z5CvIYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-surface border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition">
-              Google Scholar
-            </a>
-            <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001835916" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-surface border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition">
-              CvLAC (Minciencias)
-            </a>
-            <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-surface border border-slate-200 text-xs font-bold text-ink hover:border-pinkdata hover:text-pinkdeep transition">
-              LinkedIn
-            </a>
+          <!-- Producción científica e identificadores oficiales -->
+          <div class="pt-3">
+            <p class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">
+              PRODUCCIÓN CIENTÍFICA E IDENTIFICADORES OFICIALES
+            </p>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="https://orcid.org/0009-0001-3664-0558" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition shadow-sm">
+                ORCID · 0009-0001-3664-0558
+              </a>
+              <a href="https://scholar.google.com/citations?user=3z5CvIYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition shadow-sm">
+                Google Scholar
+              </a>
+              <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001835916" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-ink hover:border-electric hover:text-electric transition shadow-sm">
+                CvLAC (Minciencias)
+              </a>
+              <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-ink hover:border-pinkdata hover:text-pinkdeep transition shadow-sm">
+                LinkedIn
+              </a>
+            </div>
           </div>
         </div>
-      </div>
 
-      <!-- Tarjeta Conferencias -->
-      <div class="md:col-span-5 bg-surface rounded-3xl border border-slate-200/80 p-8 space-y-4">
-        <span class="inline-block px-3 py-1 rounded-full bg-pink-100 text-pinkdeep text-[11px] font-mono font-bold uppercase">Conferencias y Talleres</span>
-        <h3 class="text-xl font-extrabold text-ink">¿Organizas un evento, congreso o taller?</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Imparto charlas magistrales y talleres aplicados para universidades, congresos y empresas sobre:
-        </p>
-        <ul class="text-sm text-slate-700 space-y-2">
-          <li class="flex items-start gap-2"><span class="text-pinkdeep font-bold">•</span> Ciencia de las decisiones y cultura de datos</li>
-          <li class="flex items-start gap-2"><span class="text-electric font-bold">•</span> Inteligencia Artificial y NLP con criterio</li>
-          <li class="flex items-start gap-2"><span class="text-pinkdeep font-bold">•</span> Estadística aplicada y Sports Analytics</li>
-        </ul>
-        <div class="pt-3 flex flex-col gap-2.5">
-          <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="w-full text-center px-5 py-3.5 rounded-full bg-navy text-white text-sm font-bold hover:bg-electric transition">
-            Escribir por LinkedIn
-          </a>
-          <a href="./bachue-labs/#contacto" class="w-full text-center px-5 py-3 rounded-full bg-white border border-slate-300 text-ink text-sm font-bold hover:border-pinkdata hover:text-pinkdeep transition">
-            Solicitar propuesta / consultoría
-          </a>
+        <!-- Tarjeta Conferencias y Talleres -->
+        <div class="md:col-span-5 bg-surface rounded-2xl border border-slate-200/80 p-8 space-y-4 shadow-sm">
+          <span class="inline-block px-3 py-1 rounded-lg bg-pink-100 text-pinkdeep text-[11px] font-mono font-bold uppercase tracking-wider">
+            CONFERENCIAS Y TALLERES
+          </span>
+          <h3 class="text-xl font-extrabold text-ink leading-snug">
+            ¿Organizas un evento, congreso o taller?
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Imparto charlas magistrales y talleres aplicados para universidades, congresos y equipos corporativos sobre:
+          </p>
+          <ul class="text-sm text-slate-700 space-y-2">
+            <li class="flex items-start gap-2.5"><span class="text-electric font-bold">•</span> Ciencia de las decisiones y cultura de datos</li>
+            <li class="flex items-start gap-2.5"><span class="text-pinkdeep font-bold">•</span> Inteligencia Artificial y NLP con criterio</li>
+            <li class="flex items-start gap-2.5"><span class="text-electric font-bold">•</span> Estadística aplicada y analítica deportiva</li>
+          </ul>
+          <div class="pt-3 flex flex-col gap-2.5">
+            <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="w-full text-center px-5 py-3.5 rounded-xl bg-navy text-white text-sm font-bold hover:bg-electric transition">
+              Escribir por LinkedIn
+            </a>
+            <a href="./bachue-labs/#contacto" class="w-full text-center px-5 py-3 rounded-xl bg-white border border-slate-300 text-ink text-sm font-bold hover:border-pinkdata hover:text-pinkdeep transition">
+              Solicitar propuesta / consultoría
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -605,13 +621,18 @@
   <footer class="bg-navy text-slate-400 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between gap-8">
       <div class="space-y-2">
-        <p class="text-white font-extrabold text-base">Kevin Sossa <span class="text-skytech font-mono font-normal text-xs uppercase tracking-widest ml-1">| The Data Teacher</span></p>
+        <div class="flex items-center gap-2.5">
+          <span class="font-sans text-2xl font-bold tracking-[-0.06em] leading-none">
+            <span class="text-white">K</span><span class="bg-gradient-to-b from-slate-100 via-blue-300 to-blue-500 bg-clip-text text-transparent">S</span>
+          </span>
+          <span class="text-white font-semibold text-sm">Kevin Sossa <span class="text-slate-500 mx-1">|</span> The Data Teacher</span>
+        </div>
         <p class="text-xs text-slate-400">
           Club de Datos y Decisiones · Bachué Labs · @data.ks
         </p>
       </div>
 
-      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold">
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-semibold">
         <a href="https://www.youtube.com/@KevinSossa-TheDataTeacher" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">YouTube</a>
         <a href="https://www.instagram.com/data.ks" target="_blank" rel="noopener noreferrer" class="hover:text-pinkdata transition">Instagram (@data.ks)</a>
         <a href="https://www.linkedin.com/in/kevinsossa/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
@@ -689,18 +710,28 @@
       const mapX = (x) => ((x - xMin) / (xMax - xMin)) * w;
       const mapY = (y) => h - padBottom - (y / yMax) * (h - padBottom - padTop);
 
+      // Grilla sutil dentro del canvas
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
+      ctx.lineWidth = 1;
+      for (let tick = -4; tick <= 4; tick += 2) {
+        const gx = mapX(tick);
+        ctx.beginPath();
+        ctx.moveTo(gx, padTop);
+        ctx.lineTo(gx, h - padBottom);
+        ctx.stroke();
+      }
+
       // Eje base
       ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
-      ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.moveTo(0, h - padBottom);
       ctx.lineTo(w, h - padBottom);
       ctx.stroke();
 
-      // Gradiente azul -> rosa para el área sombreada
+      // Área sombreada con degradado azul -> rosa
       const grad = ctx.createLinearGradient(0, 0, w, 0);
       grad.addColorStop(0, 'rgba(37, 99, 235, 0.35)');
-      grad.addColorStop(0.65, 'rgba(56, 189, 248, 0.32)');
+      grad.addColorStop(0.65, 'rgba(56, 189, 248, 0.30)');
       grad.addColorStop(1, 'rgba(236, 72, 153, 0.40)');
 
       ctx.fillStyle = grad;
@@ -726,7 +757,7 @@
       }
       ctx.stroke();
 
-      // Línea de corte x en rosa vibrante
+      // Línea de corte vertical en rosa vibrante
       const cutX = mapX(cutoff);
       const cutY = mapY(normalPDF(cutoff, mu, sigma));
       ctx.strokeStyle = '#EC4899';
@@ -734,13 +765,19 @@
       ctx.lineWidth = 1.8;
       ctx.beginPath();
       ctx.moveTo(cutX, h - padBottom);
-      ctx.lineTo(cutX, cutY);
+      ctx.lineTo(cutX, padTop);
       ctx.stroke();
       ctx.setLineDash([]);
 
+      // Punto luminoso en la intersección
+      ctx.fillStyle = 'rgba(236, 72, 153, 0.35)';
+      ctx.beginPath();
+      ctx.arc(cutX, cutY, 9, 0, Math.PI * 2);
+      ctx.fill();
+
       ctx.fillStyle = '#EC4899';
       ctx.beginPath();
-      ctx.arc(cutX, cutY, 5, 0, Math.PI * 2);
+      ctx.arc(cutX, cutY, 4.5, 0, Math.PI * 2);
       ctx.fill();
 
       ctx.fillStyle = '#94A3B8';
