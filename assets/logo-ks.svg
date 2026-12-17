@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 56" fill="none" role="img" aria-label="KS Kevin Sossa | The Data Teacher">
+  <defs>
+    <linearGradient id="ksBlueGrad" x1="36" y1="8" x2="62" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="52%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <!-- Monograma KS vectorial -->
+  <path d="M4 10H10.0V24.6L23.2 10H30.4L16.2 25.5L31.1 44H23.6L10.0 28.1V44H4V10Z" fill="#FFFFFF"/>
+  <path d="M46.5 44.6C40.1 44.6 35.8 41.5 35.1 36.1H41.1C41.6 38.5 43.5 39.7 46.6 39.7C49.6 39.7 51.5 38.4 51.5 36.3C51.5 34.4 50.1 33.5 46.8 32.6L43.8 31.9C38.6 30.6 36.1 28.1 36.1 24.0C36.1 19.0 40.2 15.6 46.2 15.6C52.1 15.6 56.2 18.7 56.9 23.8H50.9C50.4 21.6 48.8 20.4 46.1 20.4C43.5 20.4 41.9 21.6 41.9 23.5C41.9 25.2 43.2 26.2 46.4 27.0L49.4 27.7C54.9 29.1 57.5 31.5 57.5 35.9C57.5 41.3 53.2 44.6 46.5 44.6Z" fill="url(#ksBlueGrad)"/>
+  <!-- Texto del logo -->
+  <text x="74" y="36" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Kevin Sossa</text>
+  <rect x="206" y="15" width="1.8" height="25" rx="0.9" fill="#94A3B8" fill-opacity="0.8"/>
+  <text x="219" y="36" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#E2E8F0">The Data Teacher</text>
+</svg>
